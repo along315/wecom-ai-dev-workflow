@@ -1,0 +1,16 @@
+# Local configuration and generated output. Never commit real workspace/task references.
+workflow.local.json
+workflow.rendered.md
+*.local.json
+*.local.toml
+.env
+.env.*
+!.env.example
+output/
+artifacts/
+screenshots/
+*.log
+*.lock
+__pycache__/
+*.py[cod]
+.DS_Store

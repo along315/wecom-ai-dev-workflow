@@ -1,0 +1,49 @@
+{
+  "workflow_name": "WeCom AI Dev Workflow",
+  "task_source": {
+    "connector": "REPLACE_ME: 已授权的企业微信任务源连接器名称",
+    "collection_ref": "REPLACE_ME: 任务集合引用（例如表格、文档或任务列表标识）",
+    "read_method": "REPLACE_ME: 读取任务列表和详情的已配置工具或操作说明",
+    "update_method": "REPLACE_ME: 仅回填已授权任务及预定字段的工具或操作说明",
+    "fields": {
+      "id": "REPLACE_ME: 任务ID字段",
+      "title": "REPLACE_ME: 标题字段",
+      "requirement": "REPLACE_ME: 需求详情字段",
+      "state": "REPLACE_ME: 状态字段",
+      "repository": "REPLACE_ME: 项目标识字段",
+      "evidence": "REPLACE_ME: 测试及证据回填字段"
+    }
+  },
+  "state_map": {
+    "queued": "待处理",
+    "in_progress": "处理中",
+    "testing": "待验证",
+    "ready_for_review": "待验收",
+    "blocked": "待人工处理"
+  },
+  "repositories": [
+    {
+      "key": "REPLACE_ME: 与任务源项目标识一致",
+      "workspace": "REPLACE_ME: 已授权工作区路径",
+      "branch_prefix": "feature/",
+      "test_command": "REPLACE_ME: 项目现有测试命令",
+      "review_method": "REPLACE_ME: 项目已有代码审查与交付要求"
+    }
+  ],
+  "verification": {
+    "allowed_environment": "test",
+    "environment_ref": "REPLACE_ME: 专用测试环境引用",
+    "test_deploy_method": "REPLACE_ME: 已授权的测试环境部署方法，或填 manual",
+    "screenshot_method": "REPLACE_ME: 已授权浏览器工具、截图方法，或填 manual",
+    "feedback_method": "REPLACE_ME: 回填任务测试结果与证据的工具及授权渠道"
+  },
+  "policy": {
+    "max_tasks_per_run": 1,
+    "parallel_tasks": false,
+    "atomic_claim_supported": false,
+    "allow_commit": false,
+    "allow_push": false,
+    "allow_test_deploy": false,
+    "allow_evidence_upload": false
+  }
+}
